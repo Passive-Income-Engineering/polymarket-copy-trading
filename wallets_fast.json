@@ -1,0 +1,112 @@
+[
+  {
+    "proxyWallet": "0x8f037a2e4fd49d11267f4ab874ab7ba745ac64d6",
+    "userName": "Anointed-Connect",
+    "pnl": 1113473.9230271399,
+    "vol": 419177.93768599996,
+    "roi": 2.656327594848818,
+    "trade_count": 100,
+    "consistency": 100.0,
+    "avg_trade_size": 167.20107378,
+    "quality_score": 265.6327594848818
+  },
+  {
+    "proxyWallet": "0xc2e7800b5af46e6093872b177b7a5e7f0563be51",
+    "userName": "beachboy4",
+    "pnl": 3660646.3230852564,
+    "vol": 1894429.168819,
+    "roi": 1.9323215580381545,
+    "trade_count": 100,
+    "consistency": 100.0,
+    "avg_trade_size": 167.20107378,
+    "quality_score": 193.23215580381546
+  },
+  {
+    "proxyWallet": "0xee613b3fc183ee44f9da9c05f53e2da107e3debf",
+    "userName": "sovereign2013",
+    "pnl": 1534018.0442676651,
+    "vol": 2332778.518383,
+    "roi": 0.6575926656470553,
+    "trade_count": 100,
+    "consistency": 100.0,
+    "avg_trade_size": 167.20107378,
+    "quality_score": 65.75926656470553
+  },
+  {
+    "proxyWallet": "0x93abbc022ce98d6f45d4444b594791cc4b7a9723",
+    "userName": "gatorr",
+    "pnl": 1197482.653637754,
+    "vol": 2125345.567467,
+    "roi": 0.5634296238540264,
+    "trade_count": 100,
+    "consistency": 100.0,
+    "avg_trade_size": 167.20107378,
+    "quality_score": 56.34296238540264
+  },
+  {
+    "proxyWallet": "0x492442eab586f242b53bda933fd5de859c8a3782",
+    "userName": "0x492442EaB586F242B53bDa933fD5dE859c8A3782-1766317541188",
+    "pnl": 4613460.617337527,
+    "vol": 10969501.969811998,
+    "roi": 0.42057156560377507,
+    "trade_count": 100,
+    "consistency": 100.0,
+    "avg_trade_size": 167.20107378,
+    "quality_score": 42.05715656037751
+  },
+  {
+    "proxyWallet": "0xbddf61af533ff524d27154e589d2d7a81510c684",
+    "userName": "Countryside",
+    "pnl": 1908048.082148281,
+    "vol": 4559752.624874,
+    "roi": 0.41845429766072145,
+    "trade_count": 100,
+    "consistency": 100.0,
+    "avg_trade_size": 167.20107378,
+    "quality_score": 41.845429766072144
+  },
+  {
+    "proxyWallet": "0xb45a797faa52b0fd8adc56d30382022b7b12192c",
+    "userName": "bcda",
+    "pnl": 1656948.7234070243,
+    "vol": 8654484.64549,
+    "roi": 0.19145550443266296,
+    "trade_count": 100,
+    "consistency": 100.0,
+    "avg_trade_size": 167.20107378,
+    "quality_score": 19.145550443266295
+  },
+  {
+    "proxyWallet": "0x2a2c53bd278c04da9962fcf96490e17f3dfb9bc1",
+    "userName": "0x2a2C53bD278c04DA9962Fcf96490E17F3DfB9Bc1-1772479215461",
+    "pnl": 2148481.5441755224,
+    "vol": 15328197.950952,
+    "roi": 0.1401653052139821,
+    "trade_count": 100,
+    "consistency": 100.0,
+    "avg_trade_size": 167.20107378,
+    "quality_score": 14.01653052139821
+  },
+  {
+    "proxyWallet": "0x204f72f35326db932158cba6adff0b9a1da95e14",
+    "userName": "swisstony",
+    "pnl": 1210787.6469303193,
+    "vol": 9804618.549058001,
+    "roi": 0.12349156072437394,
+    "trade_count": 100,
+    "consistency": 100.0,
+    "avg_trade_size": 167.20107378,
+    "quality_score": 12.349156072437394
+  },
+  {
+    "proxyWallet": "0x2005d16a84ceefa912d4e380cd32e7ff827875ea",
+    "userName": "RN1",
+    "pnl": 1376560.9418632481,
+    "vol": 13128436.168419,
+    "roi": 0.10485338270331258,
+    "trade_count": 100,
+    "consistency": 100.0,
+    "avg_trade_size": 67.5363437,
+    "quality_score": 10.485338270331258
+  }
+]
